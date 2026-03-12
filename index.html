@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sudoku Solver</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Sudoku Solver</h1>
+
+<h2 id="timer">Time: 0s</h2>
+
+<div id="board"></div>
+
+<div class="controls">
+
+<select id="difficulty">
+<option value="30">Easy</option>
+<option value="40">Medium</option>
+<option value="50">Hard</option>
+</select>
+
+<button onclick="solveSudoku()">Solve</button>
+<button onclick="generateSudoku()">Generate Puzzle</button>
+<button onclick="checkSudoku()">Check Pattern</button>
+<button onclick="showSolution()">Show Correct Pattern</button>
+<button onclick="clearBoard()">Clear</button>
+
+</div>
+
+<h2 id="result"></h2>
+
+<script src="script.js"></script>
+
+</body>
+</html>
